@@ -1,0 +1,10 @@
+</div><!--container close-->
+
+<!--footer-->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">© <?php echo date("Y"); ?> Dawn News. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
